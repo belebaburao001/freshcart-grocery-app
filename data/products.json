@@ -1,0 +1,322 @@
+[
+  {
+    "id": "p001",
+    "name": "Organic Bananas",
+    "category": "Fruits",
+    "price": 2.99,
+    "unit": "bunch",
+    "image": "/images/bananas.svg",
+    "inStock": true,
+    "description": "Fresh organic bananas, naturally ripened and full of potassium."
+  },
+  {
+    "id": "p002",
+    "name": "Red Apples",
+    "category": "Fruits",
+    "price": 4.49,
+    "unit": "kg",
+    "image": "/images/apples.svg",
+    "inStock": true,
+    "description": "Crisp and juicy red apples, perfect for snacking."
+  },
+  {
+    "id": "p003",
+    "name": "Strawberries",
+    "category": "Fruits",
+    "price": 5.99,
+    "unit": "pack",
+    "image": "/images/strawberries.svg",
+    "inStock": true,
+    "description": "Sweet and plump strawberries, hand-picked for freshness."
+  },
+  {
+    "id": "p004",
+    "name": "Fresh Avocados",
+    "category": "Fruits",
+    "price": 3.49,
+    "unit": "each",
+    "image": "/images/avocados.svg",
+    "inStock": true,
+    "description": "Perfectly ripe Hass avocados, creamy and delicious."
+  },
+  {
+    "id": "p005",
+    "name": "Blueberries",
+    "category": "Fruits",
+    "price": 6.99,
+    "unit": "pack",
+    "image": "/images/blueberries.svg",
+    "inStock": false,
+    "description": "Antioxidant-rich blueberries, bursting with flavor."
+  },
+  {
+    "id": "p006",
+    "name": "Baby Spinach",
+    "category": "Vegetables",
+    "price": 3.29,
+    "unit": "bag",
+    "image": "/images/spinach.svg",
+    "inStock": true,
+    "description": "Tender baby spinach leaves, washed and ready to eat."
+  },
+  {
+    "id": "p007",
+    "name": "Organic Carrots",
+    "category": "Vegetables",
+    "price": 2.49,
+    "unit": "bunch",
+    "image": "/images/carrots.svg",
+    "inStock": true,
+    "description": "Crunchy organic carrots, great for salads and cooking."
+  },
+  {
+    "id": "p008",
+    "name": "Cherry Tomatoes",
+    "category": "Vegetables",
+    "price": 3.99,
+    "unit": "pack",
+    "image": "/images/tomatoes.svg",
+    "inStock": true,
+    "description": "Vine-ripened cherry tomatoes, sweet and versatile."
+  },
+  {
+    "id": "p009",
+    "name": "Bell Peppers",
+    "category": "Vegetables",
+    "price": 4.29,
+    "unit": "pack",
+    "image": "/images/peppers.svg",
+    "inStock": true,
+    "description": "Colorful bell pepper trio — red, yellow, and green."
+  },
+  {
+    "id": "p010",
+    "name": "Fresh Broccoli",
+    "category": "Vegetables",
+    "price": 2.79,
+    "unit": "head",
+    "image": "/images/broccoli.svg",
+    "inStock": true,
+    "description": "Crisp broccoli crowns, packed with nutrients."
+  },
+  {
+    "id": "p011",
+    "name": "Sweet Potatoes",
+    "category": "Vegetables",
+    "price": 3.19,
+    "unit": "kg",
+    "image": "/images/sweet-potatoes.svg",
+    "inStock": true,
+    "description": "Naturally sweet and perfect for roasting or baking."
+  },
+  {
+    "id": "p012",
+    "name": "Whole Milk",
+    "category": "Dairy",
+    "price": 4.99,
+    "unit": "gallon",
+    "image": "/images/milk.svg",
+    "inStock": true,
+    "description": "Farm-fresh whole milk, pasteurized and creamy."
+  },
+  {
+    "id": "p013",
+    "name": "Greek Yogurt",
+    "category": "Dairy",
+    "price": 5.49,
+    "unit": "tub",
+    "image": "/images/yogurt.svg",
+    "inStock": true,
+    "description": "Thick and creamy Greek yogurt, high in protein."
+  },
+  {
+    "id": "p014",
+    "name": "Cheddar Cheese",
+    "category": "Dairy",
+    "price": 6.29,
+    "unit": "block",
+    "image": "/images/cheese.svg",
+    "inStock": true,
+    "description": "Sharp cheddar cheese, aged for full flavor."
+  },
+  {
+    "id": "p015",
+    "name": "Free-Range Eggs",
+    "category": "Dairy",
+    "price": 5.99,
+    "unit": "dozen",
+    "image": "/images/eggs.svg",
+    "inStock": true,
+    "description": "Farm-fresh free-range eggs, rich golden yolks."
+  },
+  {
+    "id": "p016",
+    "name": "Butter",
+    "category": "Dairy",
+    "price": 4.49,
+    "unit": "pack",
+    "image": "/images/butter.svg",
+    "inStock": true,
+    "description": "Unsalted European-style butter, perfect for baking."
+  },
+  {
+    "id": "p017",
+    "name": "Sourdough Bread",
+    "category": "Bakery",
+    "price": 5.49,
+    "unit": "loaf",
+    "image": "/images/bread.svg",
+    "inStock": true,
+    "description": "Artisan sourdough bread with a crispy crust."
+  },
+  {
+    "id": "p018",
+    "name": "Croissants",
+    "category": "Bakery",
+    "price": 4.99,
+    "unit": "pack of 4",
+    "image": "/images/croissants.svg",
+    "inStock": true,
+    "description": "Flaky, buttery French croissants, freshly baked."
+  },
+  {
+    "id": "p019",
+    "name": "Bagels",
+    "category": "Bakery",
+    "price": 3.99,
+    "unit": "pack of 6",
+    "image": "/images/bagels.svg",
+    "inStock": true,
+    "description": "Classic New York-style bagels, chewy and delicious."
+  },
+  {
+    "id": "p020",
+    "name": "Chocolate Muffins",
+    "category": "Bakery",
+    "price": 5.29,
+    "unit": "pack of 4",
+    "image": "/images/muffins.svg",
+    "inStock": false,
+    "description": "Rich double chocolate muffins with chocolate chips."
+  },
+  {
+    "id": "p021",
+    "name": "Whole Wheat Tortillas",
+    "category": "Bakery",
+    "price": 3.49,
+    "unit": "pack of 8",
+    "image": "/images/tortillas.svg",
+    "inStock": true,
+    "description": "Soft whole wheat tortillas, great for wraps."
+  },
+  {
+    "id": "p022",
+    "name": "Orange Juice",
+    "category": "Beverages",
+    "price": 4.99,
+    "unit": "bottle",
+    "image": "/images/orange-juice.svg",
+    "inStock": true,
+    "description": "Freshly squeezed orange juice, no added sugar."
+  },
+  {
+    "id": "p023",
+    "name": "Green Tea",
+    "category": "Beverages",
+    "price": 3.99,
+    "unit": "box",
+    "image": "/images/green-tea.svg",
+    "inStock": true,
+    "description": "Premium Japanese green tea bags, 20 count."
+  },
+  {
+    "id": "p024",
+    "name": "Sparkling Water",
+    "category": "Beverages",
+    "price": 2.49,
+    "unit": "pack of 6",
+    "image": "/images/sparkling-water.svg",
+    "inStock": true,
+    "description": "Refreshing sparkling mineral water, naturally carbonated."
+  },
+  {
+    "id": "p025",
+    "name": "Cold Brew Coffee",
+    "category": "Beverages",
+    "price": 6.99,
+    "unit": "bottle",
+    "image": "/images/cold-brew.svg",
+    "inStock": true,
+    "description": "Smooth cold brew concentrate, bold and rich."
+  },
+  {
+    "id": "p026",
+    "name": "Almond Milk",
+    "category": "Beverages",
+    "price": 4.29,
+    "unit": "carton",
+    "image": "/images/almond-milk.svg",
+    "inStock": true,
+    "description": "Unsweetened almond milk, creamy dairy-free alternative."
+  },
+  {
+    "id": "p027",
+    "name": "Mixed Nuts",
+    "category": "Snacks",
+    "price": 7.99,
+    "unit": "bag",
+    "image": "/images/mixed-nuts.svg",
+    "inStock": true,
+    "description": "Premium roasted mixed nuts — almonds, cashews, pecans."
+  },
+  {
+    "id": "p028",
+    "name": "Dark Chocolate",
+    "category": "Snacks",
+    "price": 4.49,
+    "unit": "bar",
+    "image": "/images/chocolate.svg",
+    "inStock": true,
+    "description": "72% dark chocolate, smooth and intensely rich."
+  },
+  {
+    "id": "p029",
+    "name": "Granola Bars",
+    "category": "Snacks",
+    "price": 5.29,
+    "unit": "box",
+    "image": "/images/granola-bars.svg",
+    "inStock": true,
+    "description": "Crunchy oat & honey granola bars, 6 count."
+  },
+  {
+    "id": "p030",
+    "name": "Potato Chips",
+    "category": "Snacks",
+    "price": 3.49,
+    "unit": "bag",
+    "image": "/images/chips.svg",
+    "inStock": true,
+    "description": "Kettle-cooked sea salt potato chips, extra crispy."
+  },
+  {
+    "id": "p031",
+    "name": "Hummus",
+    "category": "Snacks",
+    "price": 4.29,
+    "unit": "tub",
+    "image": "/images/hummus.svg",
+    "inStock": true,
+    "description": "Classic chickpea hummus with olive oil and tahini."
+  },
+  {
+    "id": "p032",
+    "name": "Trail Mix",
+    "category": "Snacks",
+    "price": 6.49,
+    "unit": "bag",
+    "image": "/images/trail-mix.svg",
+    "inStock": true,
+    "description": "Tropical trail mix with dried fruits and coconut."
+  }
+]

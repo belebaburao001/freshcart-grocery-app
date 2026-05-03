@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshCart — Premium online grocery shopping. Browse fresh fruits, vegetables, dairy, bakery items, and more. Fast delivery to your doorstep.">
+  <meta name="keywords" content="grocery, online shopping, fresh food, fruits, vegetables, dairy, bakery, delivery">
+  <title>FreshCart — Fresh Groceries, Delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="main-header">
+    <div class="header-inner">
+      <div class="logo" id="logo">
+        <span class="logo-icon">🛒</span>
+        <span class="logo-text">Fresh<span class="logo-accent">Cart</span></span>
+      </div>
+      <div class="search-bar" id="search-bar">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" placeholder="Search for groceries..." autocomplete="off">
+      </div>
+      <button class="cart-btn" id="cart-toggle" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 01-8 0"></path>
+        </svg>
+        <span class="cart-badge" id="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Fresh Groceries,<br><span class="hero-accent">Delivered to You</span></h1>
+      <p class="hero-subtitle">Handpicked quality. Farm-fresh produce. Artisan bakery. Everything you need, right at your fingertips.</p>
+      <button class="hero-cta" id="hero-cta">Shop Now</button>
+    </div>
+    <div class="hero-decoration">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+    </div>
+  </section>
+
+  <!-- Category Filter -->
+  <nav class="category-bar" id="category-bar">
+    <div class="category-bar-inner">
+      <button class="category-chip active" data-category="All">All</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content" id="main-content">
+    <!-- Products View -->
+    <section class="products-view" id="products-view">
+      <div class="section-header">
+        <h2 class="section-title" id="section-title">All Products</h2>
+        <span class="product-count" id="product-count"></span>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <!-- Products rendered by JS -->
+      </div>
+      <div class="empty-state hidden" id="empty-products">
+        <div class="empty-icon">🔍</div>
+        <h3>No products found</h3>
+        <p>Try adjusting your search or filter.</p>
+      </div>
+    </section>
+
+    <!-- Checkout View (hidden by default) -->
+    <section class="checkout-view hidden" id="checkout-view">
+      <!-- Rendered by checkout.js -->
+    </section>
+
+    <!-- Order Confirmation View (hidden by default) -->
+    <section class="confirmation-view hidden" id="confirmation-view">
+      <!-- Rendered by checkout.js -->
+    </section>
+  </main>
+
+  <!-- Cart Drawer Overlay -->
+  <div class="cart-overlay hidden" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2 class="cart-title">Your Cart</h2>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Cart items rendered by JS -->
+    </div>
+    <div class="cart-empty hidden" id="cart-empty">
+      <div class="empty-icon">🛒</div>
+      <p>Your cart is empty</p>
+      <span>Add some items to get started!</span>
+    </div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="total-row">
+          <span>Tax (8%)</span>
+          <span id="cart-tax">$0.00</span>
+        </div>
+        <div class="total-row total-final">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+      <button class="clear-cart-btn" id="clear-cart-btn">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <footer class="footer">
+    <p>© 2026 FreshCart. Built with 🤖 by 4 AI Agents.</p>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/products.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/checkout.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
